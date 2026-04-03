@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lemonade</string>
+    <string name="tap_tree">點擊檸檬樹選一顆檸檬</string>
+    <string name="squeeze_lemon">一直點檸檬來擠汁</string>
+    <string name="drink_lemonade">點擊檸檬汁來喝掉它</string>
+    <string name="restart">點擊空杯子重新開始</string>
+</resources>
